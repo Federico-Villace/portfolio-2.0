@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Federico Villace — Full Stack Developer</title>
+  <meta name="description" content="Federico Villace, desarrollador full stack en Buenos Aires. Next.js, TypeScript, agentes de IA, automatización y medios digitales." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#">FV<span>/</span></a>
+    <nav>
+      <a href="#trabajos">Trabajos</a>
+      <a href="#skills">Skills</a>
+      <a href="#trayectoria">Trayectoria</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <p class="label">00 — Buenos Aires, AR</p>
+      <h1>Federico<br />Villace</h1>
+      <p class="lede">
+        Desarrollador <strong>full stack</strong>. Construyo productos web con Next.js y TypeScript,
+        automatizaciones con <strong>agentes de IA</strong> y plataformas para <strong>medios digitales</strong>
+        — desde el frontend de un canal nacional hasta redes de portales de noticias locales.
+      </p>
+      <div class="hero-meta">
+        <div><span class="k">Hoy</span><span class="v">TV Pública</span></div>
+        <div><span class="k">Foco</span><span class="v">Next.js · IA aplicada · Ads</span></div>
+        <div><span class="k">Formación</span><span class="v">Sistemas de Información — UNLZ</span></div>
+      </div>
+      <div class="cta">
+        <a class="btn" href="#trabajos">Ver trabajos ↓</a>
+        <a class="btn ghost" href="https://github.com/Federico-Villace" target="_blank" rel="noopener">GitHub ↗</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/federico-villace/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </div>
+    </section>
+
+    <!-- TRABAJOS -->
+    <section id="trabajos">
+      <div class="section-head">
+        <p class="label">01 — Trabajos seleccionados</p>
+        <h2>Lo que fui construyendo</h2>
+      </div>
+
+      <ol class="projects">
+        <li class="project featured">
+          <div class="idx">01</div>
+          <div class="body">
+            <p class="meta">TV Pública · Frontend web · Actual</p>
+            <h3>Sitio web de TV Pública</h3>
+            <p>
+              Desarrollo del frontend del sitio del canal público nacional: portada, secciones,
+              búsqueda y espacios publicitarios con Google Ads. Despliegue con entornos
+              separados <em>dev</em> / <em>prod</em> sobre Kubernetes y pipelines de GitLab CI/CD.
+            </p>
+            <ul class="tags"><li>Next.js 15</li><li>React 19</li><li>Tailwind</li><li>Kubernetes</li><li>GitLab CI/CD</li><li>Google Ads</li></ul>
+            <a class="link" href="https://www.tvpublica.com.ar" target="_blank" rel="noopener">tvpublica.com.ar ↗</a>
+          </div>
+        </li>
+
+        <li class="project featured">
+          <div class="idx">02</div>
+          <div class="body">
+            <p class="meta">Gizmo Animation Studio · Automatización · 2026</p>
+            <h3>Outreach automatizado con agentes de IA</h3>
+            <p>
+              Sistema de prospección para un estudio de animación: un agente toma las empresas de cada
+              ciudad, encuentra en LinkedIn a los perfiles de Co-Development y Marketing, verifica sus emails,
+              redacta el primer contacto y deja todo listo para importar a HubSpot. Incluye manual operativo
+              para que el equipo comercial lo use sin depender de desarrollo.
+            </p>
+            <div class="stats">
+              <div><b>21</b><span>empresas (UK)</span></div>
+              <div><b>236</b><span>perfiles encontrados</span></div>
+              <div><b>190</b><span>contactos redactados</span></div>
+              <div><b>57</b><span>emails verificados</span></div>
+            </div>
+            <ul class="tags"><li>Relevance AI</li><li>Agentes</li><li>LinkedIn</li><li>Google Sheets</li><li>HubSpot</li></ul>
+          </div>
+        </li>
+
+        <li class="project featured">
+          <div class="idx">03</div>
+          <div class="body">
+            <p class="meta">Medios locales · Hurlingham y zona · 2025–2026</p>
+            <h3>Red de portales de noticias</h3>
+            <p>
+              Familia de plugins para WordPress + Elementor que levanta un portal de noticias completo
+              (header, portada, grillas, archivo, nota, bloques de publicidad, indicadores de mercado
+              e instalador demo). Cada plugin le da al sitio una <strong>identidad visual propia</strong>,
+              así cada medio se lee distinto desde el primer día — más de diez identidades sobre el mismo esqueleto.
+            </p>
+            <p>
+              En paralelo diseñé la arquitectura del <strong>"cerebro" multi-sitio</strong>: un backend central
+              que recibe una nota y genera con IA versiones con distinta personalidad editorial para
+              cada portal, con un costo de arranque menor a USD 15/mes.
+            </p>
+            <ul class="tags"><li>WordPress</li><li>PHP</li><li>Elementor</li><li>Node.js</li><li>PostgreSQL</li><li>Docker</li><li>Gemini / Claude</li></ul>
+          </div>
+        </li>
+
+        <li class="project featured">
+          <div class="idx">04</div>
+          <div class="body">
+            <p class="meta">Hinchas de Hurlingham · Campaña · Mundial 2026</p>
+            <h3>Figuritas Hurlingham</h3>
+            <p>
+              App para que los vecinos generen su propia figurita estilo álbum del Mundial: suben una foto
+              y la IA crea dos versiones, con la camiseta de la Selección y con la de su club del barrio.
+              Login por magic link, almacenamiento de imágenes y envío automático por email.
+            </p>
+            <ul class="tags"><li>Next.js 16</li><li>Gemini (imágenes)</li><li>Supabase</li><li>Resend</li><li>Sharp</li><li>Vercel</li></ul>
+          </div>
+        </li>
+      </ol>
+
+      <div class="section-head small">
+        <p class="label">Más proyectos</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <p class="meta">Marketing · IA</p>
+          <h4>Agencia de marketing con agentes</h4>
+          <p>Lee redes y publicidad de un negocio, lo analiza con agentes y propone campañas, contenido y creativos — con el gasto de generación siempre bajo control humano. Piloto con una concesionaria.</p>
+          <ul class="tags"><li>Next.js 16</li><li>Supabase</li><li>Meta Ads MCP</li><li>Vitest · TDD</li></ul>
+        </article>
+        <article class="card">
+          <p class="meta">Ads · Analytics</p>
+          <h4>Ads Insight Hub</h4>
+          <p>Panel de rendimiento de Meta Ads: sincronización programada, creativos en alta resolución y sugerencias generadas por IA sobre campañas o anuncios puntuales.</p>
+          <ul class="tags"><li>TypeScript</li><li>Meta Marketing API</li><li>PostgreSQL</li><li>Railway</li></ul>
+        </article>
+        <article class="card">
+          <p class="meta">Mapas · Ads</p>
+          <h4>Mapa territorial de campañas</h4>
+          <p>Centro de comando para planificar pauta sobre el GBA: los 24 partidos con polígonos oficiales del IGN, zoom continuo partido → localidad, choropleth de cobertura y alertas por zona.</p>
+          <ul class="tags"><li>Next.js 16</li><li>PMTiles</li><li>Datos IGN</li><li>42 tests</li></ul>
+        </article>
+        <article class="card">
+          <p class="meta">Logística</p>
+          <h4>Envíos Tracker</h4>
+          <p>Dashboard para seguir envíos con carga asistida por IA.</p>
+          <ul class="tags"><li>Next.js</li><li>Supabase</li><li>OpenAI</li></ul>
+        </article>
+        <article class="card">
+          <p class="meta">Producto personal</p>
+          <h4>Gym Tracker</h4>
+          <p>Rutinas, sesiones, sets y progreso. Arquitectura en capas, Server Components por defecto y validación obligatoria con Zod.</p>
+          <ul class="tags"><li>Next.js 16</li><li>Prisma</li><li>Zod</li><li>Postgres</li></ul>
+        </article>
+        <article class="card">
+          <p class="meta">Cliente</p>
+          <h4>Tarot &amp; Astronúmeros</h4>
+          <p>App web con autenticación y contenido interactivo para una marca de tarot y numerología.</p>
+          <ul class="tags"><li>Next.js</li><li>Supabase</li><li>Tailwind</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <div class="section-head">
+        <p class="label">02 — Skills</p>
+        <h2>Con qué trabajo</h2>
+      </div>
+      <div class="skills">
+        <div>
+          <h5>Frontend</h5>
+          <ul><li>TypeScript / JavaScript</li><li>React 19</li><li>Next.js (App Router, Server Actions)</li><li>Tailwind CSS</li><li>HTML / CSS</li></ul>
+        </div>
+        <div>
+          <h5>Backend &amp; datos</h5>
+          <ul><li>Node.js</li><li>PostgreSQL / Supabase</li><li>Prisma · Zod</li><li>APIs REST</li><li>PHP / WordPress</li></ul>
+        </div>
+        <div>
+          <h5>IA aplicada</h5>
+          <ul><li>Agentes (Relevance AI)</li><li>Gemini · OpenAI · Claude</li><li>Generación de imágenes y video</li><li>MCP</li><li>Control de costos de IA</li></ul>
+        </div>
+        <div>
+          <h5>Infra &amp; DevOps</h5>
+          <ul><li>Vercel · Railway</li><li>Docker</li><li>Kubernetes</li><li>GitLab CI/CD</li><li>Git</li></ul>
+        </div>
+        <div>
+          <h5>Marketing tech</h5>
+          <ul><li>Meta Ads / Graph API</li><li>Google Ads</li><li>HubSpot</li><li>Resend (email)</li><li>Mapas y datos territoriales</li></ul>
+        </div>
+        <div>
+          <h5>Prácticas</h5>
+          <ul><li>TDD (Vitest)</li><li>Arquitectura en capas</li><li>Documentación técnica</li><li>Propuestas y estimación de costos</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRAYECTORIA -->
+    <section id="trayectoria">
+      <div class="section-head">
+        <p class="label">03 — Trayectoria</p>
+        <h2>Dónde estuve</h2>
+      </div>
+      <ol class="timeline">
+        <li><span class="when">Actual</span><div><h4>TV Pública</h4><p>Desarrollo frontend del sitio web del canal.</p></div></li>
+        <li><span class="when">2026</span><div><h4>Gizmo Animation Studio</h4><p>Automatización de outreach comercial con agentes de IA.</p></div></li>
+        <li><span class="when">2025 — hoy</span><div><h4>Freelance</h4><p>Portales de noticias, campañas digitales, herramientas de ads y apps para clientes.</p></div></li>
+        <li><span class="when">2022</span><div><h4>Universidad Nacional de Lomas de Zamora</h4><p>Sistemas de Información de las Organizaciones.</p></div></li>
+      </ol>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="contact">
+      <p class="label">04 — Contacto</p>
+      <h2>¿Armamos algo?</h2>
+      <a class="mail" href="mailto:federicovillace@gmail.com">federicovillace@gmail.com</a>
+      <div class="cta">
+        <a class="btn ghost" href="https://github.com/Federico-Villace" target="_blank" rel="noopener">GitHub ↗</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/federico-villace/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span>© <span id="y">2026</span> Federico Villace</span>
+    <span>Buenos Aires, Argentina</span>
+  </footer>
+  <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+</body>
+</html>
