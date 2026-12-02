@@ -8,16 +8,28 @@
   --sans: "Inter Tight", system-ui, sans-serif;
   --mono: "JetBrains Mono", ui-monospace, monospace;
   --max: 1120px;
+  color-scheme: light;
 }
 
+/* Dark: explicit choice, or system preference when no choice was made */
+:root[data-theme="dark"] {
+  --bg: #0e0e0d;
+  --ink: #efede7;
+  --muted: #9a9890;
+  --line: #efede71f;
+  --card: #161615;
+  --accent: #ff2e4d;
+  color-scheme: dark;
+}
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
     --bg: #0e0e0d;
     --ink: #efede7;
     --muted: #9a9890;
     --line: #efede71f;
     --card: #161615;
     --accent: #ff2e4d;
+    color-scheme: dark;
   }
 }
 
@@ -45,12 +57,26 @@ ul, ol { list-style: none; }
 }
 .brand { font-family: var(--mono); font-weight: 500; text-decoration: none; letter-spacing: .04em; }
 .brand span { color: var(--accent); }
-.top nav { display: flex; gap: 28px; }
+.top nav { display: flex; gap: 28px; margin-left: auto; }
 .top nav a {
   font-family: var(--mono); font-size: 13px; text-transform: uppercase; letter-spacing: .08em;
   text-decoration: none; color: var(--muted);
 }
 .top nav a:hover { color: var(--accent); }
+.tools { display: flex; align-items: center; gap: 10px; margin-left: 28px; }
+.lang, .theme-toggle {
+  font-family: var(--mono); font-size: 12px; text-transform: uppercase; letter-spacing: .08em;
+  color: var(--ink); background: transparent; border: 1px solid var(--line);
+  padding: 5px 9px; line-height: 1.2; cursor: pointer; text-decoration: none;
+}
+.lang:hover, .theme-toggle:hover { border-color: var(--accent); color: var(--accent); }
+.theme-toggle .when-dark { display: none; }
+:root[data-theme="dark"] .theme-toggle .when-dark { display: inline; }
+:root[data-theme="dark"] .theme-toggle .when-light { display: none; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .theme-toggle .when-dark { display: inline; }
+  :root:not([data-theme="light"]) .theme-toggle .when-light { display: none; }
+}
 
 /* ---------- layout ---------- */
 main > section {
@@ -167,7 +193,8 @@ h2 { font-size: clamp(32px, 5vw, 52px); font-weight: 800; letter-spacing: -.03em
 }
 @media (max-width: 620px) {
   .top nav { gap: 16px; }
-  .top nav a:nth-child(3) { display: none; }
+  .top nav a:nth-child(3), .top nav a:nth-child(2) { display: none; }
+  .tools { margin-left: 16px; gap: 6px; }
   main > section { padding-top: 80px; }
   .hero-meta { grid-template-columns: 1fr; }
   .hero-meta > div + div { border-left: 0; padding-left: 0; border-top: 1px solid var(--line); }

@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Federico Villace — Full Stack Developer</title>
+  <meta name="description" content="Federico Villace, full stack developer based in Buenos Aires. Next.js, TypeScript, AI agents, automation and digital media." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="alternate" hreflang="es" href="../" />
+  <link rel="alternate" hreflang="en" href="./" />
+  <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#">FV<span>/</span></a>
+    <nav>
+      <a href="#work">Work</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="tools">
+      <a class="lang" href="../" hreflang="es" lang="es" title="Versión en español">ES</a>
+      <button class="theme-toggle" type="button" aria-label="Toggle light and dark theme">
+        <span class="when-light">Dark</span><span class="when-dark">Light</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <p class="label">00 — Buenos Aires, AR</p>
+      <h1>Federico<br />Villace</h1>
+      <p class="lede">
+        <strong>Full stack</strong> developer. I build web products with Next.js and TypeScript,
+        automations powered by <strong>AI agents</strong>, and platforms for <strong>digital media</strong>
+        — from agent-run marketing to networks of local news sites.
+        I've also been a <strong>programming teacher</strong> at ETEC · UBA for four years.
+      </p>
+      <div class="hero-meta">
+        <div><span class="k">Now</span><span class="v">Agent-run marketing · Gizmo · Media · Teaching at ETEC UBA</span></div>
+        <div><span class="k">Focus</span><span class="v">Next.js · Applied AI · Ads</span></div>
+        <div><span class="k">Education</span><span class="v">Information Systems — UNLZ</span></div>
+      </div>
+      <div class="cta">
+        <a class="btn" href="#work">See work ↓</a>
+        <a class="btn ghost" href="https://github.com/Federico-Villace" target="_blank" rel="noopener">GitHub ↗</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/federico-villace/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section id="work">
+      <div class="section-head">
+        <p class="label">01 — Selected work</p>
+        <h2>What I've been building</h2>
+      </div>
+
+      <ol class="projects">
+        <li class="project featured">
+          <div class="idx">01</div>
+          <div class="body">
+            <p class="meta">Marketing agency · AI · Current</p>
+            <h3>Agent-run marketing agency</h3>
+            <p>
+              A platform that reads a business's social media and advertising data, analyzes it with
+              AI agents, and uses that analysis to build campaigns, content and creatives (image and video).
+              Generation spend always goes through a <strong>cost gate with human approval</strong>.
+              MVP in progress with a pilot client in the motorcycle industry.
+            </p>
+            <ul class="tags"><li>Next.js 16</li><li>TypeScript</li><li>Supabase</li><li>Meta Ads MCP</li><li>Graph API</li><li>Gemini</li><li>Vitest · TDD</li></ul>
+          </div>
+        </li>
+
+        <li class="project featured">
+          <div class="idx">02</div>
+          <div class="body">
+            <p class="meta">Gizmo Animation Studio · Automation · Current</p>
+            <h3>AI-agent-driven outreach</h3>
+            <p>
+              A prospecting system for an animation studio: an agent takes the companies in each city,
+              finds their Co-Development and Marketing people on LinkedIn, verifies their emails,
+              drafts the first message and leaves everything ready to import into HubSpot. It ships with an
+              operations manual so the sales team can run it without relying on developers.
+            </p>
+            <div class="stats">
+              <div><b>21</b><span>companies (UK)</span></div>
+              <div><b>236</b><span>profiles found</span></div>
+              <div><b>190</b><span>messages drafted</span></div>
+              <div><b>57</b><span>emails verified</span></div>
+            </div>
+            <ul class="tags"><li>Relevance AI</li><li>Agents</li><li>LinkedIn</li><li>Google Sheets</li><li>HubSpot</li></ul>
+          </div>
+        </li>
+
+        <li class="project featured">
+          <div class="idx">03</div>
+          <div class="body">
+            <p class="meta">Local media · Hurlingham area · Current</p>
+            <h3>Network of news sites</h3>
+            <p>
+              A family of WordPress + Elementor plugins that spins up a complete news site
+              (header, front page, grids, archive, article page, ad slots, market indicators
+              and a demo installer). Each plugin gives the site its <strong>own visual identity</strong>,
+              so every outlet looks different from day one — more than ten identities on the same skeleton.
+            </p>
+            <p>
+              Alongside it, I designed the architecture of a multi-site <strong>"brain"</strong>: a central backend
+              that takes one story and uses AI to write versions with a different editorial voice for
+              each site, with a starting cost under USD 15/month.
+            </p>
+            <ul class="tags"><li>WordPress</li><li>PHP</li><li>Elementor</li><li>Node.js</li><li>PostgreSQL</li><li>Docker</li><li>Gemini / Claude</li></ul>
+          </div>
+        </li>
+
+        <li class="project featured">
+          <div class="idx">04</div>
+          <div class="body">
+            <p class="meta">ETEC · UBA · School website · Current</p>
+            <h3>Website for the UBA Technical School</h3>
+            <p>
+              For the school where I teach programming: a school website with its own CMS so staff can manage
+              content without relying on developers. Modular architecture of reusable sections and blocks, an admin panel
+              with roles and permissions, news with drafts and publishing, and SEO with a sitemap.
+            </p>
+            <ul class="tags"><li>Next.js 16</li><li>Payload CMS 3</li><li>MongoDB</li><li>TypeScript</li><li>Tailwind</li></ul>
+          </div>
+        </li>
+
+        <li class="project featured">
+          <div class="idx">05</div>
+          <div class="body">
+            <p class="meta">Hurlingham fans · Campaign · 2026 World Cup</p>
+            <h3>Figuritas Hurlingham</h3>
+            <p>
+              An app that lets local residents create their own World Cup album-style sticker: they upload a photo
+              and AI generates two versions, one in the Argentina national team jersey and one in their neighborhood club's.
+              Magic-link login, image storage and automatic delivery by email.
+            </p>
+            <ul class="tags"><li>Next.js 16</li><li>Gemini (images)</li><li>Supabase</li><li>Resend</li><li>Sharp</li><li>Vercel</li></ul>
+          </div>
+        </li>
+      </ol>
+
+      <div class="section-head small">
+        <p class="label">More projects</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <p class="meta">TV Pública · 2025</p>
+          <h4>New frontend for TV Pública</h4>
+          <p>Frontend for Argentina's national public TV channel website: front page, sections, search and Google Ads advertising, with dev/prod environments on Kubernetes and GitLab CI/CD. It was fully built but never launched.</p>
+          <ul class="tags"><li>Next.js 15</li><li>Kubernetes</li><li>GitLab CI/CD</li><li>Google Ads</li></ul>
+        </article>
+        <article class="card">
+          <p class="meta">Ads · Analytics</p>
+          <h4>Ads Insight Hub</h4>
+          <p>Meta Ads performance dashboard: scheduled sync, high-resolution creatives and AI-generated suggestions for whole campaigns or individual ads.</p>
+          <ul class="tags"><li>TypeScript</li><li>Meta Marketing API</li><li>PostgreSQL</li><li>Railway</li></ul>
+        </article>
+        <article class="card">
+          <p class="meta">Maps · Ads</p>
+          <h4>Territorial campaign map</h4>
+          <p>A command center for planning ad spend across Greater Buenos Aires: all 24 districts with official IGN boundaries, continuous zoom from district to town, coverage choropleth and per-area alerts.</p>
+          <ul class="tags"><li>Next.js 16</li><li>PMTiles</li><li>IGN data</li><li>42 tests</li></ul>
+        </article>
+        <article class="card">
+          <p class="meta">Logistics</p>
+          <h4>Shipping Tracker</h4>
+          <p>Dashboard for tracking shipments, with AI-assisted data entry.</p>
+          <ul class="tags"><li>Next.js</li><li>Supabase</li><li>OpenAI</li></ul>
+        </article>
+        <article class="card">
+          <p class="meta">Personal product</p>
+          <h4>Gym Tracker</h4>
+          <p>Routines, sessions, sets and progress. Layered architecture, Server Components by default and mandatory Zod validation.</p>
+          <ul class="tags"><li>Next.js 16</li><li>Prisma</li><li>Zod</li><li>Postgres</li></ul>
+        </article>
+        <article class="card">
+          <p class="meta">Client</p>
+          <h4>Tarot &amp; Astronúmeros</h4>
+          <p>Web app with authentication and interactive content for a tarot and numerology brand.</p>
+          <ul class="tags"><li>Next.js</li><li>Supabase</li><li>Tailwind</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <div class="section-head">
+        <p class="label">02 — Skills</p>
+        <h2>What I work with</h2>
+      </div>
+      <div class="skills">
+        <div>
+          <h5>Frontend</h5>
+          <ul><li>TypeScript / JavaScript</li><li>React 19</li><li>Next.js (App Router, Server Actions)</li><li>Tailwind CSS</li><li>HTML / CSS</li></ul>
+        </div>
+        <div>
+          <h5>Backend &amp; data</h5>
+          <ul><li>Node.js</li><li>PostgreSQL / Supabase</li><li>Prisma · Zod</li><li>REST APIs</li><li>Payload CMS · MongoDB</li><li>PHP / WordPress</li></ul>
+        </div>
+        <div>
+          <h5>Applied AI</h5>
+          <ul><li>Agents (Relevance AI)</li><li>Gemini · OpenAI · Claude</li><li>Image and video generation</li><li>MCP</li><li>AI cost control</li></ul>
+        </div>
+        <div>
+          <h5>Infra &amp; DevOps</h5>
+          <ul><li>Vercel · Railway</li><li>Docker</li><li>Kubernetes</li><li>GitLab CI/CD</li><li>Git</li></ul>
+        </div>
+        <div>
+          <h5>Marketing tech</h5>
+          <ul><li>Meta Ads / Graph API</li><li>Google Ads</li><li>HubSpot</li><li>Resend (email)</li><li>Maps and territorial data</li></ul>
+        </div>
+        <div>
+          <h5>Practices</h5>
+          <ul><li>Teaching programming</li><li>TDD (Vitest)</li><li>Layered architecture</li><li>Technical documentation</li><li>Proposals and cost estimates</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience">
+      <div class="section-head">
+        <p class="label">03 — Experience</p>
+        <h2>Where I've been</h2>
+      </div>
+      <ol class="timeline">
+        <li><span class="when">Current</span><div><h4>Agent-run marketing agency</h4><p>AI platform for analyzing and generating campaigns.</p></div></li>
+        <li><span class="when">Current</span><div><h4>Gizmo Animation Studio</h4><p>Sales outreach automation with AI agents.</p></div></li>
+        <li><span class="when">Current</span><div><h4>Network of news sites</h4><p>Multi-site WordPress platform for local media in the Hurlingham area.</p></div></li>
+        <li><span class="when">2023 — now</span><div><h4>ETEC · UBA — Programming Teacher</h4><p>Programming teacher at the UBA Technical School, now in my fourth year. I also built the school's website (Next.js + Payload CMS).</p></div></li>
+        <li><span class="when">2025</span><div><h4>TV Pública</h4><p>Built a new frontend for the channel's website (it never reached production).</p></div></li>
+        <li><span class="when">2022</span><div><h4>National University of Lomas de Zamora</h4><p>Information Systems for Organizations.</p></div></li>
+      </ol>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+      <p class="label">04 — Contact</p>
+      <h2>Let's build something?</h2>
+      <a class="mail" href="mailto:federicovillace@gmail.com">federicovillace@gmail.com</a>
+      <div class="cta">
+        <a class="btn ghost" href="https://github.com/Federico-Villace" target="_blank" rel="noopener">GitHub ↗</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/federico-villace/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span>© <span id="y">2026</span> Federico Villace</span>
+    <span>Buenos Aires, Argentina</span>
+  </footer>
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+    document.querySelector(".theme-toggle").addEventListener("click", function () {
+      var root = document.documentElement;
+      var current = root.dataset.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      var next = current === "dark" ? "light" : "dark";
+      root.dataset.theme = next;
+      try { localStorage.setItem("theme", next); } catch (e) {}
+    });
+  </script>
+</body>
+</html>
